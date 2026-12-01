@@ -3,7 +3,7 @@
 /**
  * Plugin Name:       Uldin WebP
  * Description:       Zet geüploade PNG-afbeeldingen automatisch om naar WebP. Bestaande afbeeldingen omzetten kan met `wp uldin-webp convert`.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      8.1
  * Author:            Uldin
@@ -20,7 +20,7 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 require_once __DIR__ . '/src/Converter.php';
 require_once __DIR__ . '/src/Uploads.php';
