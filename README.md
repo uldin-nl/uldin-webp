@@ -16,12 +16,12 @@ Er is geen instellingenpagina; de plugin werkt zodra hij actief is.
 
 ## Installatie
 
-Met Composer (Bedrock/Radicle), zodra de repository bereikbaar is:
+Met Composer (Bedrock/Radicle):
 
 ```json
 {
     "repositories": [
-        { "type": "vcs", "url": "<url van deze repository>" }
+        { "type": "vcs", "url": "git@github.com:uldin-nl/uldin-webp.git" }
     ]
 }
 ```
